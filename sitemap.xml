@@ -7,6 +7,7 @@
   </url>
   <url>
     <loc>https://awesomecopy.app/blog</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
   </url>
@@ -75,5 +76,17 @@
   </url>
   <url>
     <loc>https://awesomecopy.app/support</loc>
+  </url>
+  <url>
+    <loc>https://awesomecopy.app/blog/how-to-see-clipboard-history-on-mac</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://awesomecopy.app/blog/sync-clipboard-history-mac-iphone</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://awesomecopy.app/blog/import-clipboard-history-awesome-copy</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
 </urlset>

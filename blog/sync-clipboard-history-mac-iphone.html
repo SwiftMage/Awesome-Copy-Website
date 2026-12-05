@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17371664680"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'AW-17371664680');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Sync Clipboard History Between Mac and iPhone | Awesome Copy</title>
+    <meta name="description" content="Use Apple’s Universal Clipboard for a single copy, or sync saved clipboard history between Mac and iPhone with Awesome Copy. Includes a quick text test.">
+    <link rel="canonical" href="https://awesomecopy.app/blog/sync-clipboard-history-mac-iphone">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://awesomecopy.app/blog/sync-clipboard-history-mac-iphone">
+    <meta property="og:title" content="How to Sync Clipboard History Between Mac and iPhone">
+    <meta property="og:description" content="Use Apple’s Universal Clipboard for a single copy, or sync saved clipboard history between Mac and iPhone with Awesome Copy. Includes a quick text test.">
+    <meta property="og:image" content="https://awesomecopy.app/images/iphone%2015%20with%20frame.webp">
+    <meta property="og:image:alt" content="Awesome Copy clipboard history open on an iPhone">
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://awesomecopy.app/blog/sync-clipboard-history-mac-iphone">
+    <meta name="twitter:title" content="How to Sync Clipboard History Between Mac and iPhone">
+    <meta name="twitter:description" content="Use Apple’s Universal Clipboard for a single copy, or sync saved clipboard history between Mac and iPhone with Awesome Copy. Includes a quick text test.">
+    <meta name="twitter:image" content="https://awesomecopy.app/images/iphone%2015%20with%20frame.webp">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "How to Sync Clipboard History Between Mac and iPhone",
+    "description": "Use Apple’s Universal Clipboard for a single copy, or sync saved clipboard history between Mac and iPhone with Awesome Copy. Includes a quick text test.",
+    "datePublished": "2026-12-05",
+    "author": {
+        "@type": "Organization",
+        "name": "Awesome Copy",
+        "url": "https://awesomecopy.app/"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "Awesome Copy",
+        "url": "https://awesomecopy.app/"
+    },
+    "image": "https://awesomecopy.app/images/iphone%2015%20with%20frame.webp",
+    "url": "https://awesomecopy.app/blog/sync-clipboard-history-mac-iphone",
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://awesomecopy.app/blog/sync-clipboard-history-mac-iphone"
+    }
+}
+    </script>
+
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="../images/App icon.webp">
+    <style>
+        .blog-post-page {
+            padding: calc(var(--nav-height) + var(--spacing-4xl)) 0 var(--spacing-5xl);
+            min-height: 100vh;
+        }
+        .blog-post {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        .blog-post-header {
+            margin-bottom: var(--spacing-3xl);
+        }
+        .blog-post-meta {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-md);
+        }
+        .blog-post-category {
+            font-size: var(--font-size-xs);
+            font-weight: 600;
+            color: var(--color-primary);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            background: rgba(0, 122, 255, 0.1);
+            padding: var(--spacing-xs) var(--spacing-sm);
+            border-radius: var(--radius-sm);
+        }
+        .blog-post-date {
+            font-size: var(--font-size-sm);
+            color: var(--color-text-tertiary);
+        }
+        .blog-post-title {
+            font-size: clamp(var(--font-size-2xl), 5vw, var(--font-size-4xl));
+            font-weight: 700;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+            margin-bottom: var(--spacing-lg);
+        }
+        .blog-post-excerpt {
+            font-size: var(--font-size-lg);
+            color: var(--color-text-secondary);
+            line-height: 1.6;
+        }
+        .blog-post-content {
+            font-size: var(--font-size-base);
+            line-height: 1.8;
+            color: var(--color-text-secondary);
+        }
+        .blog-post-content h2 {
+            font-size: var(--font-size-xl);
+            font-weight: 600;
+            color: var(--color-text);
+            margin-top: var(--spacing-3xl);
+            margin-bottom: var(--spacing-lg);
+        }
+        .blog-post-content h3 {
+            font-size: var(--font-size-lg);
+            font-weight: 600;
+            color: var(--color-text);
+            margin-top: var(--spacing-2xl);
+            margin-bottom: var(--spacing-md);
+        }
+        .blog-post-content p {
+            margin-bottom: var(--spacing-lg);
+        }
+        .blog-post-content strong {
+            color: var(--color-text);
+        }
+        .blog-post-content ul, .blog-post-content ol {
+            margin-bottom: var(--spacing-lg);
+            padding-left: var(--spacing-xl);
+        }
+        .blog-post-content li {
+            margin-bottom: var(--spacing-sm);
+        }
+        .blog-post-content a {
+            color: var(--color-primary);
+        }
+        .blog-post-content a:hover {
+            text-decoration: underline;
+        }
+        .feature-box {
+            background: var(--color-background-secondary);
+            border-radius: var(--radius-lg);
+            padding: var(--spacing-xl);
+            margin: var(--spacing-xl) 0;
+        }
+        .feature-box h4 {
+            font-size: var(--font-size-base);
+            font-weight: 600;
+            color: var(--color-text);
+            margin-bottom: var(--spacing-sm);
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+        }
+        .feature-box p {
+            margin-bottom: 0;
+            font-size: var(--font-size-sm);
+        }
+        .feature-box ul {
+            margin-bottom: 0;
+            margin-top: var(--spacing-sm);
+        }
+        .feature-box li {
+            font-size: var(--font-size-sm);
+        }
+        .keyboard-shortcut {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--spacing-xs);
+        }
+        .key {
+            display: inline-block;
+            background: var(--color-background);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-sm);
+            padding: var(--spacing-xs) var(--spacing-sm);
+            font-family: 'SF Mono', SFMono-Regular, Consolas, monospace;
+            font-size: var(--font-size-sm);
+            font-weight: 500;
+            color: var(--color-text);
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+            min-width: 28px;
+            text-align: center;
+        }
+        .key-combo {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            margin: 0 var(--spacing-xs);
+        }
+        .key-plus {
+            color: var(--color-text-tertiary);
+            font-size: var(--font-size-sm);
+        }
+        .shortcut-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: var(--spacing-lg) 0;
+        }
+        .shortcut-table th,
+        .shortcut-table td {
+            padding: var(--spacing-md);
+            text-align: left;
+            border-bottom: 1px solid var(--color-border);
+        }
+        .shortcut-table th {
+            font-weight: 600;
+            color: var(--color-text);
+            font-size: var(--font-size-sm);
+        }
+        .shortcut-table td {
+            font-size: var(--font-size-sm);
+        }
+        .shortcut-table td:first-child {
+            width: 40%;
+        }
+        .tip-callout {
+            background: linear-gradient(135deg, rgba(52, 199, 89, 0.1), rgba(52, 199, 89, 0.05));
+            border-left: 3px solid #34c759;
+            border-radius: var(--radius-md);
+            padding: var(--spacing-lg);
+            margin: var(--spacing-xl) 0;
+        }
+        .tip-callout p {
+            margin-bottom: 0;
+        }
+        .pro-tip {
+            background: linear-gradient(135deg, rgba(255, 149, 0, 0.1), rgba(255, 149, 0, 0.05));
+            border-left: 3px solid #ff9500;
+        }
+        .step-list {
+            counter-reset: step-counter;
+            list-style: none;
+            padding-left: 0;
+        }
+        .step-list li {
+            counter-increment: step-counter;
+            position: relative;
+            padding-left: var(--spacing-3xl);
+            margin-bottom: var(--spacing-lg);
+        }
+        .step-list li::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 28px;
+            height: 28px;
+            background: var(--color-primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--font-size-sm);
+            font-weight: 600;
+        }
+        .blog-post-nav {
+            display: flex;
+            justify-content: space-between;
+            margin-top: var(--spacing-4xl);
+            padding-top: var(--spacing-xl);
+            border-top: 1px solid var(--color-border);
+        }
+        .blog-post-nav a {
+            color: var(--color-primary);
+            text-decoration: none;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-xs);
+        }
+        .blog-post-nav a:hover {
+            text-decoration: underline;
+        }
+        .hero-image {
+            width: 100%;
+            border-radius: var(--radius-xl);
+            margin-bottom: var(--spacing-3xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        @media (max-width: 768px) {
+            .shortcut-table th,
+            .shortcut-table td {
+                padding: var(--spacing-sm);
+            }
+        }
+
+        .guide-answer { margin: 0 0 var(--spacing-xl); padding: var(--spacing-lg); border-left: 3px solid var(--color-primary); background: var(--color-background-secondary); border-radius: var(--radius-md); }
+        .blog-post-content kbd { font-family: ui-monospace, monospace; font-size: 0.93em; }
+        .guide-media { margin: var(--spacing-2xl) 0; }
+        .guide-media img, .guide-media video { display: block; width: 100%; height: auto; border-radius: var(--radius-md); background: var(--color-background-secondary); }
+        .guide-media figcaption { color: var(--color-text-secondary); margin-top: var(--spacing-sm); font-size: var(--font-size-sm); }
+        .guide-phone img { width: min(100%, 20rem); margin: 0 auto; }
+        .guide-screen img { width: min(100%, 29rem); margin: 0 auto; }
+        .guide-table-wrap { overflow-x: auto; max-width: 100%; }
+    </style>
+    <!-- Vercel Web Analytics -->
+    <script>
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="/" class="nav-logo">
+                <img src="../images/App icon.webp" alt="Awesome Copy" class="nav-logo-icon">
+                <span>Awesome Copy</span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="/#features">Features</a>
+                <a href="/pricing">Pricing</a>
+                <a href="/#faq">FAQ</a>
+                <a href="/blog">Blog</a>
+            </div>
+            <a href="/downloads" class="nav-cta">Download</a>
+            <button class="nav-mobile-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Blog Post Content -->
+    <article class="blog-post-page">
+        <div class="container">
+            <div class="blog-post">
+                <header class="blog-post-header">
+                    <div class="blog-post-meta">
+                        <span class="blog-post-category">iCloud Sync</span>
+                        <time class="blog-post-date" datetime="2026-12-05">December 5, 2026</time>
+                    </div>
+                    <h1 class="blog-post-title">How to Sync Clipboard History Between Mac and iPhone</h1>
+                </header>
+                <div class="blog-post-content">
+                    <div class="guide-answer"><p>To paste something you just copied on a nearby Apple device, use Apple’s <strong>Universal Clipboard</strong>. To find and reuse earlier copies on your Mac and iPhone, use a clipboard manager that syncs saved history. Awesome Copy does that through iCloud.</p></div>
+                    <h2>Universal Clipboard and clipboard history do different jobs</h2>
+<div class="guide-table-wrap"><table class="shortcut-table"><thead><tr><th scope="col">If you want to…</th><th scope="col">Use this</th></tr></thead><tbody><tr><td>Copy a link on Mac and paste it on a nearby iPhone right away</td><td><strong>Universal Clipboard.</strong> It makes the latest copy available briefly. It does not give you a browsable history across devices.</td></tr><tr><td>Find the link again after copying other things</td><td><strong>Awesome Copy with iCloud Sync.</strong> Open the saved history on either device and look for the link.</td></tr></tbody></table></div>
+<p>For Universal Clipboard, Apple says to use the same Apple Account, keep the devices nearby, and turn on Wi‑Fi, Bluetooth, and Handoff. See <a href="https://support.apple.com/en-us/102430">Apple’s Universal Clipboard setup</a>.</p>
+<h2>Set up shared clipboard history in Awesome Copy</h2>
+<ol><li>Install <a href="/downloads">Awesome Copy for Mac</a> and <a href="https://apps.apple.com/us/app/awesome-copy-mobile-clipboard/id6749878668">Awesome Copy Mobile Clipboard</a> on your iPhone. The same steps apply to iPad.</li><li>Check that both devices use the same Apple Account for iCloud.</li><li>In Awesome Copy on Mac, open <strong>Settings → iCloud Sync</strong> and turn on <strong>Enable iCloud Sync</strong>. On the iPhone, open Awesome Copy’s settings and confirm iCloud sync is on there too.</li><li>Copy a short test phrase on Mac, then copy something else. Open Awesome Copy on the iPhone and look for the first phrase in the history. Tap it to copy it, then paste it where you need it.</li></ol>
+<figure class="guide-media guide-phone"><img src="/images/iphone%2015%20with%20frame.webp" alt="Awesome Copy clipboard history open on an iPhone" loading="lazy" decoding="async"><figcaption>Open Awesome Copy on iPhone to find an earlier clip.</figcaption></figure>
+<h2>If the clip doesn’t appear</h2>
+<p>Start with plain text. Make sure the clip appears in Awesome Copy on the Mac first, then open the app on your iPhone and give it a moment to sync. If it’s still missing, check the Apple Account and in-app iCloud settings on both devices. If text syncs but copied files don’t, check the file-sync option and size limit. Follow the <a href="/icloud-troubleshooting">iCloud sync troubleshooting guide</a> for more checks.</p>
+<p>Saving and syncing history is different from capturing everything you copy on an iPhone in the background. If iOS asks for permission to paste while adding an item, follow the prompt if you want Awesome Copy to save it.</p>
+<p>Just trying to find an older copy on your Mac? Start with <a href="/blog/how-to-see-clipboard-history-on-mac">the Spotlight clipboard history shortcut</a>.</p>
+                    <div class="feature-box">
+                        <h2>Try Awesome Copy on Mac</h2>
+                        <p><a href="/downloads">Download the stable Mac release</a>, or read <a href="/blog/import-clipboard-history-awesome-copy">How to Import Clipboard History into Awesome Copy</a>.</p>
+                    </div>
+                </div>
+
+                <nav class="blog-post-nav">
+                    <a href="/blog">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M19 12H5M12 19l-7-7 7-7"/>
+                        </svg>
+                        Back to Blog
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </article>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-bg">
+            <img src="../images/minimal-framed.webp" alt="" loading="lazy">
+        </div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="../images/App icon.webp" alt="Awesome Copy" class="footer-logo">
+                    <span class="footer-name">Awesome Copy</span>
+                    <p class="footer-tagline">Copy once. Sync everywhere.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <a href="/#features">Features</a>
+                        <a href="/pricing">Pricing</a>
+                        <a href="/#faq">FAQ</a>
+                        <a href="/blog">Blog</a>
+                        <a href="/release-notes">Release Notes</a>
+                        <a href="/community">Community</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <a href="/privacy">Privacy Policy</a>
+                        <a href="/terms">Terms of Service</a>
+                        <a href="/refund-policy">Refund Policy</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <a href="/crash-reports">Submit Crash Report</a>
+                        <a href="/troubleshooting">Troubleshooting</a>
+                        <a href="/support">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Awesome Copy. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="https://x.com/AwesomeCopyApp" aria-label="Twitter/X" target="_blank" rel="noopener noreferrer">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.reddit.com/r/awesomecopy" aria-label="Reddit" target="_blank" rel="noopener noreferrer">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/>
+                        </svg>
+                    </a>
+                    <a href="https://discord.gg/TP6YnhT5sG" aria-label="Discord" target="_blank" rel="noopener noreferrer">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
