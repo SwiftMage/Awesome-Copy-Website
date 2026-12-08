@@ -303,6 +303,7 @@
 
                 <!-- Table of Contents -->
                 <div class="version-toc">
+                    <a href="#v8.1">v8.1</a>
                     <a href="#v8.0">v8.0</a>
                     <a href="#v7.0">v7.0</a>
                     <a href="#v6.2">v6.2</a>
@@ -327,10 +328,81 @@
                     <a href="#v3.0">v3.0</a>
                 </div>
 
+                <!-- Version 8.1 -->
+                <div class="version-block" id="v8.1">
+                    <div class="version-header">
+                        <span class="version-badge latest">Version 8.1</span>
+                    </div>
+
+                    <div class="version-columns">
+                        <div>
+                            <div class="version-category">
+                                <h3 class="category-title">New Features</h3>
+                                <ul class="release-summary-list new-features">
+                                    <li><span><strong>Local LLM Integration:</strong> Added support for integrating with locally running large language models.</span></li>
+                                    <li><span><strong>Drag to Reposition:</strong> Hold Option while dragging the clipboard history window to reposition it along any screen edge or into a floating position.</span></li>
+                                    <li><span><strong>HTML Text Highlighting:</strong> Added support for HTML-based text highlighting, preserving syntax highlighting and text styling from apps like VS Code.</span></li>
+                                    <li><span><strong>Multi-Item Rearranging:</strong> Select and drag multiple clipboard items to rearrange them at once.</span></li>
+                                    <li><span><strong>Advanced YAML Scripting:</strong> Added a dedicated area for writing full YAML scripts within the Text Selection Extensions settings.</span></li>
+                                    <li><span><strong>Sticky Note Pinning:</strong> Added a pin button directly to the sticky note window chrome.</span></li>
+                                    <li><span><strong>Screen Text Capture Highlighting:</strong> Text is now visually highlighted as you capture it from your screen.</span></li>
+                                </ul>
+                            </div>
+
+                            <div class="version-category">
+                                <h3 class="category-title">Changes &amp; Improvements</h3>
+                                <ul class="release-summary-list improvements">
+                                    <li>Reduced the delay before the Text Selection popup appears.</li>
+                                    <li>YouTube link previews now display the video title instead of the channel name.</li>
+                                    <li>Improved scrolling performance and reduced memory usage while scrolling through clipboard history.</li>
+                                    <li>Added smooth animations when changing the clipboard history window between screen edges.</li>
+                                    <li>When positioned beside the focused app, Awesome Copy automatically repositions itself to the screen edge if that app is minimized or closed.</li>
+                                    <li>Improved app exclusion handling to recognize clipboard source indicators, allowing background copying from apps like VoiceInk to be ignored.</li>
+                                    <li>Link previews can now expand beyond a 1:1 aspect ratio in the masonry layout.</li>
+                                    <li>Refined the appearance of snippets in the vertical list.</li>
+                                    <li>Improved the Accessibility permissions setup experience with a drag-and-drop interface and shortcuts to System Settings.</li>
+                                    <li>Added the ability to replace numbered callout circles in the image annotation editor.</li>
+                                    <li>Refined the image annotation sizing slider.</li>
+                                    <li>Adding new items to the Text Selection popup menu no longer disrupts the placement of existing items.</li>
+                                    <li>Improved the sticky note creation animation by removing the translucent square that appeared while dragging.</li>
+                                    <li>Reorganized settings and consolidated advanced options into the Advanced Settings section.</li>
+                                    <li>Removed unnecessary Normal and Minimal view options from the overflow menu when using the horizontal layout.</li>
+                                    <li>Updated the default clipboard history window position to the bottom of the screen with a height of 900 pixels.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="version-category">
+                                <h3 class="category-title">Bug Fixes</h3>
+                                <ul class="release-summary-list fixes">
+                                    <li>Fixed a reported crash that could occur after leaving Awesome Copy running for extended periods.</li>
+                                    <li>Fixed additional stability issues.</li>
+                                    <li>Fixed clipboard history hotkey behavior across multiple monitors.</li>
+                                    <li>Fixed an issue where selecting "Beside Focused App" did not immediately reposition the window.</li>
+                                    <li>Fixed left-side positioning when using the "Beside Focused App" option.</li>
+                                    <li>Fixed an issue where the Open Window on Copy feature was not triggered after capturing screen text or copying images.</li>
+                                    <li>Fixed the Paste Stack incorrectly pasting the newest item first when configured to paste oldest to newest.</li>
+                                    <li>Fixed the permissions flow for snippet hotkeys.</li>
+                                    <li>Fixed background contrast issues with certain rich text clipboard items.</li>
+                                    <li>Restored missing bottom toolbar shadows.</li>
+                                    <li>Fixed unresponsive buttons in the sticky note bottom toolbar.</li>
+                                    <li>Fixed the "Dump Now" button for NSPasteboard system data in the Support settings.</li>
+                                    <li>Fixed translation issues in Advanced Settings.</li>
+                                    <li>Excluded Apple Maps from Text Selection copy actions to prevent unintended copying while dragging the map.</li>
+                                    <li>Fixed a slight, unintended scroll movement when copying a new item.</li>
+                                    <li>Fixed compressed audio file titles when album artwork was unavailable.</li>
+                                    <li>Fixed an issue where dragging and dropping multiple clipboard items would only copy a single item.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
                 <!-- Version 8.0 -->
                 <div class="version-block" id="v8.0">
                     <div class="version-header">
-                        <span class="version-badge latest">Version 8.0</span>
+                        <span class="version-badge">Version 8.0</span>
                     </div>
 
                     <div class="version-columns">

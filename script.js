@@ -460,7 +460,7 @@ function initSmoothScroll() {
             // Skip if it's just "#"
             if (href === '#') return;
 
-            const target = document.querySelector(href);
+            const target = document.getElementById(href.slice(1));
 
             if (target) {
                 e.preventDefault();
