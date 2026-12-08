@@ -3,6 +3,15 @@
     <channel>
         <title>Awesome Copy</title>
         <item>
+            <title>8.2b1</title>
+            <pubDate>Tue, 08 Dec 2026 12:18:54 -0500</pubDate>
+            <sparkle:version>422</sparkle:version>
+            <sparkle:shortVersionString>8.2b1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:channel>beta</sparkle:channel>
+            <enclosure url="https://github.com/kindparkllc/Awesome-Copy/releases/download/Beta/AwesomeCopy-8.2b1-422.dmg" sparkle:edSignature="wvjfhZxagPs0+exLQ+a199aD2fGcK/3mRkzMmVIYYh+5HGKrPgTApwFkXjtdF1qOnRTDV+Kfb/0m3rJKInnsCA==" length="28311406" type="application/octet-stream" />
+        </item>
+        <item>
             <title>8.1</title>
             <pubDate>Tue, 08 Dec 2026 11:25:30 -0500</pubDate>
             <sparkle:version>421</sparkle:version>
